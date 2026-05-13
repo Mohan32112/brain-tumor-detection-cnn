@@ -1,0 +1,6 @@
+tensorflow
+numpy
+matplotlib
+h5py
+pillow
+Keras
